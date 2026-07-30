@@ -1,16 +1,3 @@
-# Khởi tạo giỏ hàng ban đầu
-raw_cart = [
-    {"id": "SP1", "ten": " Áo sơ mi nam ", "gia": 150000, "sl": 2},
-    {"id": "SP2", "ten": "Quần tây ", "gia": 250000, "sl": 1}
-]
-
-# Chuẩn hóa tên và tính tổng tiền
-for item in raw_cart:
-    item["ten"] = item["ten"].strip()
-    item["tong_tien"] = item["gia"] * item["sl"]
-
-print("Giỏ hàng sau khi xử lý:", raw_cart)
-
 
 raw_cart = [
     {"id": "SP1", "ten": " Áo sơ mi nam ", "gia": 150000, "sl": 2, "danh_muc": "Thời trang"},
